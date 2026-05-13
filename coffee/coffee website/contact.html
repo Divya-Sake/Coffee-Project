@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Love</title>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+   *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+html{scroll-behavior:smooth;
+}
+body{
+background:#fdf8f3;
+color:#222;
+}
+/* HEADER */
+header{
+width:100%;
+background:#2d1b12;
+padding:18px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav{display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+color:#fff;
+font-size:32px;
+font-weight:700;
+}
+.logo span{
+color:#c58b55;
+}
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+nav ul li a{
+color:#fff;
+text-decoration:none;
+transition:0.3s;
+font-size:16px;
+}
+nav ul li a:hover{
+color:#c58b55;
+}
+.contact-section{
+position:relative;
+padding:120px 8%;
+overflow:hidden;
+background:
+linear-gradient(rgba(0,0,0,0.75),
+rgba(0,0,0,0.75)),url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1400&auto=format&fit=crop');
+ background-size:cover;
+ background-position:center;
+ background-attachment:fixed;
+}
+.floating-img{
+ position:absolute;
+ width:180px;
+height:180px;
+ object-fit:cover;
+ border-radius:50%;
+border:6px solid rgba(255,255,255,0.2);
+animation:float 4s ease-in-out infinite;
+opacity:0.9;
+}
+.coffee-1{
+top:80px;
+left:-40px;
+}
+.coffee-2{
+bottom:80px;
+right:-40px;
+}
+@keyframes float{
+0%{
+    transform:translateY(0);
+}
+50%{
+    transform:translateY(-20px);
+}
+100%{
+    transform:translateY(0);
+}
+}
+.contact-overlay{
+position:relative;
+z-index:2;
+}
+.contact-heading{
+ text-align:center;
+ margin-bottom:70px;
+}
+.contact-heading h1{
+ color:#fff;
+ font-size:60px;
+ margin-bottom:15px;
+}
+.contact-heading p{
+ color:#ddd;
+ max-width:750px;
+ margin:auto;
+line-height:1.8;
+ font-size:18px;
+}
+.contact-container{
+display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:50px;
+ align-items:center;
+}
+.contact-info{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,0.1);
+}
+.contact-info h2{
+color:#fff;
+ font-size:36px;
+ margin-bottom:20px;
+}
+.contact-info p{
+ color:#ddd;
+ line-height:1.8;
+margin-bottom:25px;
+}
+.info-box{
+ margin-bottom:25px;
+}
+.info-box h3{
+ color:#c58b55;
+ margin-bottom:8px;
+}
+.info-box span{
+ color:#eee;
+}
+.contact-form{
+    background:rgba(255,255,255,0.08);
+ backdrop-filter:blur(12px);
+ padding:40px;
+ border-radius:25px;
+ border:1px solid rgba(255,255,255,0.1);
+}
+.contact-form input,
+.contact-form textarea{
+ width:100%;
+ padding:16px;
+ margin-bottom:20px;
+ border:none;
+ border-radius:12px;
+ background:rgba(255,255,255,0.1);
+ color:#fff;
+ outline:none;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+color:#ddd;
+}
+.contact-form textarea{
+ height:160px;
+}
+.contact-form button{
+ width:100%;
+ padding:16px;
+    border:none;
+ border-radius:50px;
+    background:#c58b55;
+ color:#fff;
+    font-size:17px;
+ cursor:pointer;
+ transition:0.4s;
+}
+.contact-form button:hover{
+ background:#fff;
+ color:#2d1b12;
+ transform:translateY(-5px);
+}
+footer{
+background:#1b120d;
+color:#fff;
+padding:80px 8% 20px;
+}
+.footer-container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+}
+.footer-logo{
+font-size:35px;
+margin-bottom:15px;
+}
+.footer-logo span{
+color:#c58b55;
+}
+.footer-box p{
+color:#bbb;
+line-height:1.8;
+margin-bottom:12px;
+}
+.footer-box h3{
+ margin-bottom:20px;
+ font-size:24px;
+}
+.footer-box ul{
+list-style:none;
+}
+.footer-box ul li{
+margin-bottom:15px;
+}
+.footer-box ul li a{
+text-decoration:none;
+color:#bbb;
+display:flex;
+align-items:center;
+gap:10px;
+transition:0.3s;
+}
+.footer-box ul li a:hover{
+color:#c58b55;
+transform:translateX(6px);
+}
+.social-links{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+.social-links a{
+ width:45px;
+    height:45px;
+ background:#2d1b12;
+color:#fff;
+ border-radius:50%;
+display:flex;
+ justify-content:center;
+    align-items:center;
+ text-decoration:none;
+transition:0.4s;
+}
+.social-links a:hover{
+ background:#c58b55;
+ transform:translateY(-6px);
+}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.1);
+ margin-top:50px;
+ padding-top:20px;
+text-align:center;
+}
+.footer-bottom p{
+color:#aaa;
+ letter-spacing:1px;
+}
+
+</style>
+</head>
+<body>
+   <header>
+<nav>
+<div class="logo">Coffee<span>Love</span></div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="contact-section" id="contact">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ65nH3aDTTlO9lsLqCLllG6qO5fvL-M3Jtkg&s";
+class="floating-img coffee-1">
+<img src="https://cdn.shopify.com/s/files/1/0445/3321/9490/files/south-indian-filter-coffee-served-traditional-brass-stainless-steel-cup_480x480.jpg?v=1702635110";
+class="floating-img coffee-2">
+<div class="contact-overlay">
+<div class="contact-heading">
+<h1>Let's Brew Something Beautiful</h1>
+<p>Visit our cozy cafe, enjoy handcrafted coffee,and experience the perfect blend of flavor and comfort.</p>
+</div>
+<div class="contact-container">
+<div class="contact-info">
+<h2>Visit Coffee Love></h2>
+<p>Step into a warm atmosphere filled with rich coffee aroma,soft music, and unforgettable flavors.</p>
+<div class="info-box">
+<h3>Email</h3>
+<span>coffeebliss@gmail.com</span>
+</div>
+<div class="info-box">
+<h3>Phone</h3>
+<span>+91 9876543210</span>
+</div>
+<div class="info-box">
+<h3>Location</h3>
+<span>Hyderabad, India</span>
+</div>
+</div>
+
+<div class="contact-form">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Write Your Message"></textarea>
+<button>Send Message</button>
+</div>
+</div>
+</div>
+
+</section>
+
+<footer>
+<div class="footer-container">
+<div class="footer-box">
+<h2 class="footer-logo">
+Coffee<span>Love</span></h2>
+<p>Where every cup tells a story ☕  Fresh coffee, cozy vibes, and unforgettable moments.</p>
+<div class="social-links">
+<a href="#">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a href="#">
+<i class="fa-brands fa-facebook-f"></i>
+</a>
+<a href="#">
+<i class="fa-brands fa-twitter"></i>
+</a>
+<a href="#">
+<i class="fa-brands fa-youtube"></i>
+</a>
+</div>
+</div>
+<div class="footer-box">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#home">
+<i class="fa-solid fa-house"></i> Home
+</a>
+</li>
+<li><a href="#about">
+<i class="fa-solid fa-mug-hot"></i> About
+</a>
+</li>
+<li><a href="#menu">
+<i class="fa-solid fa-utensils"></i> Menu
+</a>
+</li>
+<li><a href="faq.html">
+<i class="fa-solid fa-circle-question"></i> FAQ
+</a>
+</li>
+<li><a href="contact.html">
+<i class="fa-solid fa-phone"></i> Contact
+</a>
+</li>
+</ul>
+</div>
+<div class="footer-box">
+<h3>Opening Hours</h3>
+<p>☀ Monday - Friday : 8AM - 11PM</p>
+<p>🌙 Saturday : 9AM - 12AM</p>
+<p>❤️ Sunday : Family Day</p>
+</div>
+<div class="footer-box">
+<h3>Contact Info</h3>
+<p>📍 Hyderabad, India</p>
+<p>📞 +91 8639003746</p>
+<p>✉ coffeelove@gmail.com</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>
+© 2026 Coffee Love | Crafted with ☕ and creativity
+</p>
+</div>
+</footer>
+
+    
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Love></title>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+html{scroll-behavior:smooth;
+}
+body{
+background:#fdf8f3;
+color:#222;
+}
+/* HEADER */
+header{
+width:100%;
+background:#2d1b12;
+padding:18px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav{display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+color:#fff;
+font-size:32px;
+font-weight:700;
+}
+.logo span{
+color:#c58b55;
+}
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+nav ul li a{
+color:#fff;
+text-decoration:none;
+transition:0.3s;
+font-size:16px;
+}
+nav ul li a:hover{
+color:#c58b55;
+}
+ .menu-section{
+ padding:120px 8%;
+ background:#f6f1ea;
+}
+.menu-heading{
+ text-align:center;
+ margin-bottom:70px;
+}
+.menu-heading h1{
+ font-size:60px;
+color:#2d1b12;
+ margin-bottom:15px;
+}
+.menu-heading p{
+  max-width:750px;
+  margin:auto;
+ line-height:1.8;
+ color:#666;
+ font-size:18px;
+}
+.menu-container{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+ gap:35px;
+}
+.menu-card{
+ background:#fff;
+ border-radius:28px;
+ overflow:hidden;
+ box-shadow:0 10px 30px rgba(0,0,0,0.08);
+ transition:0.4s;
+}
+.menu-card:hover{
+ transform:translateY(-12px);
+}
+.menu-card img{
+ width:100%;
+ height:280px;
+ object-fit:cover;
+  transition:0.5s;
+}
+.menu-card:hover img{
+ transform:scale(1.08);
+}
+.menu-content{
+  padding:28px;
+}
+.menu-title{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-bottom:18px;
+}
+.menu-title h2{
+ font-size:28px;
+ color:#2d1b12;
+}
+.menu-title span{
+ background:#c58b55;
+ color:#fff;
+ padding:8px 18px;
+ border-radius:30px;
+font-size:15px;
+}
+.menu-content p{
+ color:#666;
+ line-height:1.8;
+ margin-bottom:25px;
+}
+.menu-content a{
+ display:inline-block;
+text-decoration:none;
+background:#2d1b12;
+ color:#fff;
+ padding:14px 28px;
+ border-radius:50px;
+ transition:0.4s;
+}
+.menu-content a:hover{
+ background:#c58b55;
+ transform:translateY(-4px);
+}
+
+footer{
+background:#1b120d;
+color:#fff;
+padding:80px 8% 20px;
+}
+.footer-container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+}
+.footer-logo{
+font-size:35px;
+margin-bottom:15px;
+}
+.footer-logo span{
+color:#c58b55;
+}
+.footer-box p{
+color:#bbb;
+line-height:1.8;
+margin-bottom:12px;
+}
+.footer-box h3{
+ margin-bottom:20px;
+ font-size:24px;
+}
+.footer-box ul{
+list-style:none;
+}
+.footer-box ul li{
+margin-bottom:15px;
+}
+.footer-box ul li a{
+text-decoration:none;
+color:#bbb;
+display:flex;
+align-items:center;
+gap:10px;
+transition:0.3s;
+}
+.footer-box ul li a:hover{
+color:#c58b55;
+transform:translateX(6px);
+}
+.social-links{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+.social-links a{
+ width:45px;
+    height:45px;
+ background:#2d1b12;
+color:#fff;
+ border-radius:50%;
+display:flex;
+ justify-content:center;
+    align-items:center;
+ text-decoration:none;
+transition:0.4s;
+}
+.social-links a:hover{
+ background:#c58b55;
+ transform:translateY(-6px);
+}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.1);
+ margin-top:50px;
+ padding-top:20px;
+text-align:center;
+}
+.footer-bottom p{
+color:#aaa;
+ letter-spacing:1px;
+}
+
+</style>
+</head>
+<body>
+
+  <header>
+<nav>
+<div class="logo">Coffee<span>Love</span></div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="menu-section" id="menu">
+<div class="menu-heading">
+<h1>Crafted Coffee Selection</h1>
+<p>Experience handcrafted beverages, rich flavors, and authentic cafe-style creations made fresh every day.</p>
+</div>
+
+<div class="menu-container">
+<div class="menu-card">
+<img src="https://thumbs.dreamstime.com/b/cup-cappuccino-coffee-art-coffee-beans-wooden-table-58182476.jpg">
+<div class="menu-content">
+<div class="menu-title">
+<h2>Classic Cappuccino</h2>
+<span>$8</span>
+</div>
+<p>Velvety espresso blended with steamed milk and topped with smooth creamy foam.</p>
+<a href="#">Add To Order</a>
+</div>
+</div>
+
+
+
+<div class="menu-card">
+<img src="https://www.shutterstock.com/image-photo/iced-caramel-macchiato-whipped-cream-600nw-2598689709.jpg">
+<div class="menu-content">
+<div class="menu-title">
+<h2>Caramel Macchiato</h2>
+<span>$10</span>
+</div>
+<p>Rich espresso layered with silky milk and finished with sweet caramel drizzle.</p>
+<a href="#">Add To Order</a>
+</div>
+</div>
+
+
+
+<div class="menu-card">
+<img src="https://img.magnific.com/premium-photo/cold-brew-coffee-with-creamy-milk-sugar_1079150-336962.jpg?semt=ais_hybrid&w=740&q=80">
+<div class="menu-content">
+<div class="menu-title">
+<h2>Cold Brew Coffee</h2>
+<span>$9</span>
+</div>
+<p>Slow brewed for 18 hours to createa smooth refreshing coffee experience.</p>
+<a href="#">Add To Order</a>
+</div>
+</div>
+
+
+<div class="menu-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzDAaBahasPFy0VmcapnWTHNIDVBAiEISZ9A&s">
+<div class="menu-content">
+<div class="menu-title">
+<h2>Hazelnut Latte</h2>
+<span>$11</span>
+</div>
+<p>Creamy latte infused with roasted hazelnut flavor for a warm comforting taste.</p>
+<a href="#">Add To Order</a>
+</div>
+</div>
+
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=1000&auto=format&fit=crop">
+<div class="menu-content">
+<div class="menu-title">
+<h2>Chocolate Mocha</h2>
+<span>$12</span>
+</div>
+<p>
+Premium chocolate blended with espresso for a rich sweet coffee indulgence.</p>
+<a href="#">Add To Order</a>
+</div>
+</div>
+
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1000&auto=format&fit=crop">
+<div class="menu-content">
+<div class="menu-title">
+<h2>Vanilla Espresso</h2>
+<span>$9</span>
+</div>
+<p>
+Strong espresso balanced with soft vanilla flavor and creamy steamed milk.</p>
+<a href="#">Add To Order</a>
+</div>
+</div>
+</div>
+
+</section>
+
+
+<footer>
+<div class="footer-container">
+<div class="footer-box">
+<h2 class="footer-logo">
+Coffee<span>Love</span></h2>
+<p>Where every cup tells a story ☕  Fresh coffee, cozy vibes, and unforgettable moments.</p>
+<div class="social-links">
+<a href="#">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a href="#">
+<i class="fa-brands fa-facebook-f"></i>
+</a>
+<a href="#">
+<i class="fa-brands fa-twitter"></i>
+</a>
+<a href="#">
+<i class="fa-brands fa-youtube"></i>
+</a>
+</div>
+</div>
+<div class="footer-box">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#home">
+<i class="fa-solid fa-house"></i> Home
+</a>
+</li>
+<li><a href="#about">
+<i class="fa-solid fa-mug-hot"></i> About
+</a>
+</li>
+<li><a href="#menu">
+<i class="fa-solid fa-utensils"></i> Menu
+</a>
+</li>
+<li><a href="faq.html">
+<i class="fa-solid fa-circle-question"></i> FAQ
+</a>
+</li>
+<li><a href="contact.html">
+<i class="fa-solid fa-phone"></i> Contact
+</a>
+</li>
+</ul>
+</div>
+<div class="footer-box">
+<h3>Opening Hours</h3>
+<p>☀ Monday - Friday : 8AM - 11PM</p>
+<p>🌙 Saturday : 9AM - 12AM</p>
+<p>❤️ Sunday : Family Day</p>
+</div>
+<div class="footer-box">
+<h3>Contact Info</h3>
+<p>📍 Hyderabad, India</p>
+<p>📞 +91 8639003746</p>
+<p>✉ coffeelove@gmail.com</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>
+© 2026 Coffee Love | Crafted with ☕ and creativity
+</p>
+</div>
+</footer>
+
+    
+</body>
+</html>
